@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolf / Ubaid - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0a0f1a;
+      --primary: #00ffe7;
+      --accent: #ff007f;
+      --text: #ffffff;
+      --text-muted: #999999;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 2rem;
+      text-align: center;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: var(--primary);
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      font-family: 'Roboto Mono', monospace;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #121826;
+      border: 1px solid var(--primary);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px var(--accent);
+    }
+
+    h2 {
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary);
+      }
+      to {
+        text-shadow: 0 0 20px var(--accent), 0 0 30px var(--accent);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ubaid / Wolf</h1>
+    <p>Digital Craftsman · Designer · Developer</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>About Me</h2>
+      <p>I’m Ubaid, also known as Wolf — a creative professional who blends technology with art. Passionate about design, code, and visual storytelling.</p>
+    </div>
+
+    <div class="card">
+      <h2>Projects</h2>
+      <p>Coming soon: A showcase of my web projects, apps, and digital experiments.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Get in touch via email or follow my digital trail across platforms. (Add your links here)</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Wolf / Ubaid. All rights reserved.
+  </footer>
+</body>
+</html>
